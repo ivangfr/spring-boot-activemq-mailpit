@@ -46,12 +46,11 @@ public class EmailService {
   public boolean cancelEmail(UUID id) {
     return repository
         .findByIdAndStatus(id, EmailStatus.PENDING)
-        .map(
-            entity -> {
-              entity.setStatus(EmailStatus.CANCELLED);
-              repository.save(entity);
-              return true;
-            })
+        .map(entity -> {
+          entity.setStatus(EmailStatus.CANCELLED);
+          repository.save(entity);
+          return true;
+        })
         .orElse(false);
   }
 }
