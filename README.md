@@ -89,7 +89,7 @@ flowchart TB
 
 In a terminal and inside the `spring-boot-activemq-mailpit` root folder run:
 ```bash
-podman compose up -d
+docker compose up -d
 ```
 
 ## Running application using Maven
@@ -136,7 +136,7 @@ In a terminal and inside the `spring-boot-activemq-mailpit` root folder, run the
 
 To stop and remove Docker Compose containers, network, and volumes, go to a terminal and, inside the `spring-boot-activemq-mailpit` root folder, run the following command:
 ```bash
-podman compose down -v
+docker compose down -v
 ```
 
 ## Running Tests
