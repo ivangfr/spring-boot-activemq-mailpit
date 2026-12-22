@@ -19,7 +19,7 @@ import org.springframework.test.context.junit.jupiter.SpringExtension;
 
 @ExtendWith(SpringExtension.class)
 @Import(EmailConsumer.class)
-class EmailConsumerTest {
+class EmailConsumerTests {
 
   @Autowired private EmailConsumer consumer;
 

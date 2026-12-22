@@ -28,7 +28,7 @@ import org.springframework.test.context.junit.jupiter.SpringExtension;
 @ExtendWith(SpringExtension.class)
 @Import(EmailProducer.class)
 @TestPropertySource(properties = "activemq.queue.scheduled-emails=scheduled-emails.events")
-class EmailProducerTest {
+class EmailProducerTests {
 
   @Autowired private EmailProducer producer;
 

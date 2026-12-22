@@ -8,7 +8,7 @@ import jakarta.validation.Validator;
 import java.util.Set;
 import org.junit.jupiter.api.Test;
 
-class CreateEmailRequestTest {
+class CreateEmailRequestTests {
 
   @Test
   void constructor_shouldCreateValidRequest() {

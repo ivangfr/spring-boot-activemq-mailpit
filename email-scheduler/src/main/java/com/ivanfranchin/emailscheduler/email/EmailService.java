@@ -18,16 +18,7 @@ public class EmailService {
   private final EmailProducer producer;
 
   public EmailMessage createEmail(CreateEmailRequest request) {
-    EmailStatus status = request.delayInMillis() == 0 ? EmailStatus.IMMEDIATE : EmailStatus.PENDING;
-
-    EmailEntity entity =
-        EmailEntity.builder()
-            .toEmail(request.to())
-            .subject(request.subject() != null ? request.subject() : "")
-            .body(request.body() != null ? request.body() : "")
-            .delayInMillis(request.delayInMillis())
-            .status(status)
-            .build();
+    EmailEntity entity = request.toDomain();
 
     EmailEntity saved = repository.save(entity);
 

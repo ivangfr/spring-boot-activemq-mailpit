@@ -15,7 +15,7 @@ import org.springframework.test.context.junit.jupiter.SpringExtension;
 
 @ExtendWith(SpringExtension.class)
 @Import(EmailSender.class)
-class EmailSenderTest {
+class EmailSenderTests {
 
   @Autowired private EmailSender emailSender;
 

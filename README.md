@@ -85,7 +85,7 @@ flowchart TB
 - [`Java 25`](https://www.oracle.com/java/technologies/downloads/#java25) or higher;
 - A containerization tool (e.g., [`Docker`](https://www.docker.com), [`Podman`](https://podman.io), etc.)
 
-## Start Docker Compose services
+## Start Environment
 
 In a terminal and inside the `spring-boot-activemq-mailpit` root folder run:
 ```bash

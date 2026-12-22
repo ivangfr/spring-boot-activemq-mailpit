@@ -15,7 +15,7 @@ import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
 
 @WebMvcTest(EmailController.class)
-class EmailControllerTest {
+class EmailControllerTests {
 
   @MockitoBean private EmailService emailService;
 
